@@ -1,0 +1,177 @@
+@media(max-width:1024px){
+     .wrapper{
+        padding-inline: 4rem;
+    }
+    html{
+        font-size: 59.375%;
+    }
+        .hero-content .heading{
+    font-size: 7vw;
+
+}
+.hero-section-btns{
+gap: 3rem;
+
+}
+
+.socials{
+
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+   
+
+}
+.prority-area{
+    gap: 2rem;
+}
+
+}
+
+
+
+
+
+@media(max-width:768px){
+    html{
+        font-size: 62.5%;
+    }
+    .wrapper{
+        padding-inline: 2.4rem;
+    }
+
+    .hero-section{
+        flex-direction: column;
+        padding-block: 8rem;
+        overflow: hidden;
+
+    }
+    .hero-content{
+        width: 100%;
+
+    }
+     .hero-image{
+        width: 100%;
+
+    }
+
+    .nav-list{
+        display: none;
+    }
+    .navbar .btn{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+    }
+    .hamburger i{
+        
+        font-size: 2.4rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .hero-section.wrapper{
+        padding-top: 12rem;
+    }
+    .hero-content .heading{
+    font-size: 10vw;
+
+}
+
+.prority-area{
+    grid-template-columns: 1fr;
+    gap: 2rem;
+
+}
+.products-grid{
+    grid-template-columns: 1fr 1fr;
+    
+}
+.order-section-area{
+    background-color: var(--hint-yellow);
+    border-radius: 3rem;
+    display: grid;
+    gap: 4rem;
+    grid-template-columns: 1fr;
+    align-items: center;
+    padding-block: 4rem;
+}
+.order-content h2{
+    font-size: 7vw;
+    line-height: 1.1;
+
+}
+.order-content p{
+    font-size: 2rem;
+}
+.order-image{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.order-image img{
+    width: 70%;
+
+
+   
+}
+.footer-grid{
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+.second-footer{
+    margin-left: 0;
+}
+.little-heading {
+  color: var(--gold-finger);
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+.order-content h2 {
+  font-size: 9vw;
+  line-height: 1.1;
+  margin-top: 1rem;
+}
+
+.big-heading {
+  color: var(--lead);
+  text-transform: capitalize;
+  font-size: 5rem;
+  font-weight: 800;
+}
+
+.products-grid{
+    grid-template-columns: repeat(2 ,1fr);
+
+}
+.mobile-menu{
+    display: flex;
+}
+}
+
+
+
+@media(max-width:425px){
+    .hero-section-btns{
+        flex-direction: column;
+        align-items: flex-start;
+
+    }
+    .products-grid{
+    grid-template-columns: 1fr;
+
+}
+.input{
+    width: 100%;
+    flex-direction: column;
+}
+.input .btn{
+    margin-top: 2rem;
+    width: 100%;
+}
+}
